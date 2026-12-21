@@ -1,0 +1,39 @@
+KNN EXPERIMENT RESULTS
+==================================================
+
+Training images: 224
+Validation images: 48
+Image size: (32, 32)
+Distance metric: Euclidean
+Voting method: Uniform
+
+K = 1
+Accuracy: 0.4792
+Precision: 0.4847
+Recall: 0.4792
+F1-score: 0.4777
+
+K = 3
+Accuracy: 0.4375
+Precision: 0.4472
+Recall: 0.4375
+F1-score: 0.4230
+
+K = 5
+Accuracy: 0.4792
+Precision: 0.5084
+Recall: 0.4792
+F1-score: 0.4760
+
+K = 7
+Accuracy: 0.4792
+Precision: 0.4760
+Recall: 0.4792
+F1-score: 0.4735
+
+K = 9
+Accuracy: 0.5000
+Precision: 0.5160
+Recall: 0.5000
+F1-score: 0.5057
+
